@@ -1,0 +1,6 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/buttoncss.uss?fileID=7433441132597879392&amp;guid=14b08569d51ac2d4b8b1cca8cd3d4116&amp;type=3#buttoncss" />
+    <ui:VisualElement style="flex-grow: 1; position: absolute; width: 1920px; height: 1080px; background-image: url(&quot;project://database/Assets/UI/Ui_assets/Title_screen_Background.png?fileID=2800000&amp;guid=d66c5ce35f339a74b9d4cfc2dca3d6bd&amp;type=3#Title_screen_Background&quot;); top: -2px; left: 0;">
+        <ui:VisualElement name="VisualElement" style="flex-grow: 1; position: absolute; width: 1200px; height: 260px; left: 401px; top: 72px; background-image: url(&quot;project://database/Assets/UI/Ui_assets/minecraft%20logo%20.png?fileID=2800000&amp;guid=1d91b5abcacb686449b0126341b8ba8e&amp;type=3#minecraft logo &quot;);" />
+    </ui:VisualElement>
+</ui:UXML>
